@@ -383,7 +383,7 @@ ul {
     margin-top:50px ;
 }
 .gallery-img {
-    height: 77.1875rem;
+    aspect-ratio: 1171 / 1235;
     --gap: 1.25rem;
     display: flex;
     flex-wrap: wrap;
