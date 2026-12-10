@@ -1,0 +1,14 @@
+# Operating system junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
+.idea/
+
+# Archives and backups
+*.rar
+*.zip
+*.7z
+*.bak
