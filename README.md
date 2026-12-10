@@ -26,7 +26,7 @@ A responsive one-page restaurant website built with plain HTML and CSS, as pract
 
 ## Live demo
 
-ADD-YOUR-GITHUB-PAGES-LINK-HERE
+https://abdelmoneimsaid.github.io/mealify/
 
 ## About
 
