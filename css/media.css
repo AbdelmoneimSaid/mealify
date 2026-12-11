@@ -70,3 +70,15 @@
     }
     
 }
+@media screen and (max-width: 992px) {
+    .chefs-cards .card {
+        width: calc(calc(100% - var(--gap)) / 2);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .chefs-cards .card,
+    .contact .details > div {
+        width: 100%;
+    }
+}
