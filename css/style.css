@@ -126,7 +126,7 @@ body:has(.contact:target) .contact-link::before {
 }
 
 /* ---------- Dark mode ---------- */
-body:has(#mode:checked) {
+html[data-theme="dark"] {
     color-scheme: dark;
     background-color: #0d0d0d;
 
