@@ -3,6 +3,10 @@
     padding: 0px;
     box-sizing: border-box;
 }
+html{
+    scroll-padding-top: 110px;
+}
+
 a{text-decoration: none; color: #4f4f5a;}
 ul li{list-style: none;}
 .section-bg{
