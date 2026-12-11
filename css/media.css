@@ -82,3 +82,20 @@
         width: 100%;
     }
 }
+@media screen and (max-width: 992px) {
+    footer .container {
+        flex-wrap: wrap;
+    }
+    footer :is(.about, .contact-details) {
+        width: calc(calc(100% - var(--gap)) / 2);
+    }
+    footer .subscription {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    footer :is(.about, .subscription, .contact-details) {
+        width: 100%;
+    }
+}
