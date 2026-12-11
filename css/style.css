@@ -153,7 +153,9 @@ html[data-theme="dark"] {
     .content p { color: #b4b4be; }
     .button .video { color: #f2f2f4; }
     .button .video:hover { color: #ff4d4d; }
-
+    .button .video .icon i { color: #000; }
+    nav .L-D-mode i { color: #f2f2f4; }
+    nav .L-D-mode i:hover { color: #ff4d4d; }
     .chefs-cards .card { background-color: #161616; box-shadow: 3px 3px 15px 0 #00000066; }
     .card picture::before { background-image: url(../image/team-shape-dark.svg); }
     .card-content h3 { color: #f2f2f4; }
