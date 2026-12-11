@@ -1,35 +1,29 @@
 @media screen and (min-width: 1400px) {
-    .containar {
+    .container {
         max-width: 1320px;
     }
     
 }
 @media screen and (max-width: 1400px) {
-    .containar {
+    .container {
         max-width: 1150px;
     }
     
 }
 @media screen and (max-width: 1200px) {
-    .containar {
-        max-width: 1150px;
-    }
-    
-}
-@media screen and (max-width: 1400px) {
-    .containar {
+    .container {
         max-width: 960px;
     }
     
 }
 @media screen and (max-width: 992px) {
-    .containar {
+    .container {
         max-width: 720px;
     }
     
 }
 @media screen and (max-width: 768px) {
-    .containar {
+    .container {
         max-width: 540px;
     }
     
@@ -43,9 +37,12 @@
     
 }
 @media screen and (max-width: 992px) {
-    header .containar {
+    header .container {
       flex-direction: column-reverse;
       justify-content: center;
+    }
+    header picture {
+        width: 100%;
     }
     .content {
         width: 100%;
