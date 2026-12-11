@@ -125,8 +125,60 @@ body:has(.contact:target) .contact-link::before {
     width: 100%;
 }
 
-body:has(.L-D-mode input:checked){
-    background: #e61414;
+/* ---------- Dark mode ---------- */
+body:has(#mode:checked) {
+    color-scheme: dark;
+    background-color: #0d0d0d;
+
+    nav {
+        background-color: #0d0d0d;
+        box-shadow: 0 0 14px 0 #00000080;
+    }
+    nav ul li a { color: #d4d4dc; }
+    nav ul li a:hover { color: #fff; }
+    nav .logo1 a { color: #fff; }
+    &:not(:has(:target)) .home-link,
+    &:has(.home:target) .home-link,
+    &:has(.chefs:target) .chefs-link,
+    &:has(.gallery:target) .gallery-link,
+    &:has(.contact:target) .contact-link { color: #fff; }
+
+    .section-bg,
+    .gallery { background-color: #141414; }
+
+    .main-title h2 { color: #9a9aa8; }
+    .main-title p { color: #f2f2f4; }
+
+    .content h2 { color: #f2f2f4; }
+    .content p { color: #b4b4be; }
+    .button .video { color: #f2f2f4; }
+    .button .video:hover { color: #ff4d4d; }
+
+    .chefs-cards .card { background-color: #161616; box-shadow: 3px 3px 15px 0 #00000066; }
+    .card picture::before { background-image: url(../image/team-shape-dark.svg); }
+    .card-content h3 { color: #f2f2f4; }
+    .card-content span,
+    .card-content p { color: #a3a3b0; }
+    .chefs-cards .social-box { background-color: #ffffff14; }
+    .chefs-cards .social-box i { color: #c9c9d4; }
+    .chefs-cards .social-box i:hover { color: #fff; }
+
+    .contact .details > div { background-color: #161616; }
+    .contact .details h3 { color: #a8a8b4; }
+    .contact .details p,
+    .contact .details a,
+    .contact .details strong { color: #e6e6ec; }
+    .contact form { background-color: #161616; box-shadow: 0 0 1.875rem #00000066; }
+    .contact form :is(input, textarea) {
+        background-color: #0d0d0d;
+        border-color: #2b2b2b;
+        color: #f2f2f4;
+    }
+    .contact form :is(input, textarea)::placeholder { color: #8f8f9c; }
+
+    .gallery-img picture { border-color: #141414; }
+
+    footer { border-top: 1px solid #2b2b2b; }
 }
 body:has(.L-D-mode input:checked) .L-D-mode .L{
     display: block;
